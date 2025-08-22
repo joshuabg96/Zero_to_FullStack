@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="get">       <!-- To create a form we use <form>-->
+        <label for="nam">Write your name:</label> <!-- "for" is used to redirect the pointer to the box with the same id for example "nam"-->
+        <br>
+        <input type="text" value="Write your name"> <!-- We create an input box with a default value-->
+        <br>
+        <input type="text" placeholder="Write your name" maxlength="8" minlength="1" name="name" id="nam" size="20"> <!-- Another way to create a input box but with more options-->
+        <br>
+        <label>Introduce your email</label>
+        <br>
+        <input type="email" name="email" id="">
+        <br>
+        <label>Introduce your password</label>
+        <br>
+        <input type="password" name="password">
+        <br>
+        <label>Introduce your age</label>
+        <br>
+        <input type="number" min="1" max="80" name="age" id="">
+        <br>
+        <input type="checkbox" name="sex" value="male">Male
+        <input type="checkbox" name="sex" value="Woman">Woman
+        <br>
+        <br>
+        <input type="radio" name="sex">Male
+        <input type="radio" name="sex">Woman
+        <br>
+        <br>
+        <input type="button" value="Send">
+        <input type="submit" value="Submit">
+        <br>
+        <br>
+        <select name="Country" id="">
+            <option value="Mexico">México</option>
+            <option value="Colombia">Colombia</option>
+            <option value="CostaRica">Costa Rica</option>
+            <option value="Perú">Perú</option>
+        </select>
+        <br>
+        <br>
+        <input type="color" name="color" id="">
+        <br>
+        <input type="range">
+    </form>
+</body>
+</html>
