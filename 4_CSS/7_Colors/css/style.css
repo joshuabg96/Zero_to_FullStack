@@ -1,0 +1,10 @@
+/* you can see more colors from https://www.w3schools.com/cssref/css_colors.php */
+h1
+{
+    color: red;
+    /* Hexadecimal colors*/
+    color: #A52A2A;
+    /* RGB colors from https://htmlcolorcodes.com/*/
+    color: rgb(160, 3, 194);
+
+}

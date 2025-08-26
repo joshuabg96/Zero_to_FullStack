@@ -1,0 +1,49 @@
+/*
+    Selectors
+*/
+
+/* Universal Selectors */
+*{
+    /*Define a fonts list with a priority order */
+    font-family: Verdana, Arial, Tahoma, sans-serif;
+}
+
+/* label selector */
+/* All the modifications will be applied to h1 label*/
+h1{
+    /* Modify the background color of all h1 label */
+    background: red;
+    /* Modify the letter color */
+    color: white;
+    /* Inner Margin */
+    padding: 10px;
+}
+
+/* All the modification will be applied to a label*/
+a{
+    /* Modification of letter size*/
+    font-size: 18px;
+    /*Modification of letter color*/
+    color: green;
+    /* Remove underline of the letters*/
+    text-decoration: none;
+}
+
+/* All the modification will be applied to a label inside fotter*/
+footer a{
+    /* Color Modification*/
+    color: red;
+}
+
+/* all the modification will be applied to a id="description" and id="title"*/
+#description, #title{
+    /* create a border of 5px of tickness, solid and black*/
+    border: 5px solid black;
+    /* Separate the letter from the border */
+    padding: 15px;
+}
+
+#title{
+    background: blue;
+    border: 2px dashed white;
+}

@@ -1,0 +1,90 @@
+/*
+    Selectors
+*/
+
+/* Universal Selectors */
+*{
+    /*Define a fonts list with a priority order */
+    font-family: Verdana, Arial, Tahoma, sans-serif;
+}
+
+/* label selector */
+/* All the modifications will be applied to h1 label*/
+h1{
+    /* Modify the background color of all h1 label */
+    background: red;
+    /* Modify the letter color */
+    color: white;
+    /* Inner Margin */
+    padding: 10px;
+}
+
+/* All the modification will be applied to a label*/
+a{
+    /* Modification of letter size*/
+    font-size: 18px;
+    /*Modification of letter color*/
+    color: green;
+    /* Remove underline of the letters*/
+    text-decoration: none;
+}
+
+/* All the modification will be applied to a label inside fotter*/
+footer a{
+    /* Color Modification*/
+    color: red;
+}
+
+/* all the modification will be applied to a id="description" and id="title"*/
+#description, #title{
+    /* create a border of 5px of tickness, solid and black*/
+    border: 5px solid black;
+    /* Separate the letter from the border */
+    padding: 15px;
+}
+
+#title{
+    background: blue;
+    border: 2px dashed white;
+}
+
+
+/* Class Selector */
+/* All the changes will be apllied to class="Paragraph2"*/
+.Paragraph2{
+    /* Apply italic  and bold to all the paragraph*/
+    font-style: italic;
+    font-weight: bold;
+}
+
+.Paragraph1, .Paragraph3{
+    /*Add the background color to the paragraph*/
+    background-color: green;
+    /* Change the font color*/
+    color: white;
+    /* Add a space*/
+    padding: 10px;
+}
+
+.Paragraph3{
+    background: orange;
+    color: black;
+}
+
+
+
+/* Attribute Selector*/
+/* We apply the changes to all id="user" and form section*/
+#User form{
+    border: 5px solid blue;
+    padding: 20px;
+    /* Apply a margin top and bottom to all the form*/
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* Apply the changes to all form's elements*/
+#User form *{
+    /* Each element will be in a single line*/
+    display: block;
+}

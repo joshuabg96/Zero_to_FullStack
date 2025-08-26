@@ -1,0 +1,159 @@
+/*
+    Selectors
+*/
+
+/* Universal Selectors */
+*{
+    /*Define a fonts list with a priority order */
+    font-family: Verdana, Arial, Tahoma, sans-serif;
+}
+
+/* label selector */
+/* All the modifications will be applied to h1 label*/
+h1{
+    /* Modify the background color of all h1 label */
+    background: red;
+    /* Modify the letter color */
+    color: white;
+    /* Inner Margin */
+    padding: 10px;
+}
+
+/* All the modification will be applied to a label*/
+a{
+    /* Modification of letter size*/
+    font-size: 18px;
+    /*Modification of letter color*/
+    color: green;
+    /* Remove underline of the letters*/
+    text-decoration: none;
+}
+
+/* All the modification will be applied to a label inside fotter*/
+footer a{
+    /* Color Modification*/
+    color: red;
+}
+
+/* all the modification will be applied to a id="description" and id="title"*/
+#description, #title{
+    /* create a border of 5px of tickness, solid and black*/
+    border: 5px solid black;
+    /* Separate the letter from the border */
+    padding: 15px;
+}
+
+#title{
+    background: blue;
+    border: 2px dashed white;
+}
+
+
+/* Class Selector */
+/* All the changes will be apllied to class="Paragraph2"*/
+.Paragraph2{
+    /* Apply italic  and bold to all the paragraph*/
+    font-style: italic;
+    font-weight: bold;
+}
+
+.Paragraph1, .Paragraph3{
+    /*Add the background color to the paragraph*/
+    background-color: green;
+    /* Change the font color*/
+    color: white;
+    /* Add a space*/
+    padding: 10px;
+}
+
+.Paragraph3{
+    background: orange;
+    color: black;
+}
+
+
+
+/* Attribute Selector*/
+/* We apply the changes to all id="user" and form section*/
+#User form{
+    border: 5px solid blue;
+    padding: 20px;
+    /* Apply a margin top and bottom to all the form*/
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* Apply the changes to all form's elements*/
+#User form *{
+    /* Each element will be in a single line*/
+    display: block;
+}
+
+/* Using ^, for example ^="www" you are saying that all the elements that start with "www"*/
+a[href^="www"]
+{
+    color: blue;
+}
+
+/* Using $, for example $="com" you are saying that all the elements that finish with "com"*/
+a[href$="com"]
+{
+    color: rgb(255, 0, 0);
+}
+
+/* Using * you are saying that all the elements that includes the given value will be impacted*/
+a[href*="wikipedia"]
+{
+    color: yellow;
+}
+
+/* Modify all the input with type="text"*/
+input[type="text"]
+{
+    margin-bottom: 15px;
+    padding: 10px;
+    width: 300px;
+}
+
+input[type="submit"]
+{
+    background: green;
+    color: white;
+    padding: 15px;
+    font-size: 15px;
+    text-transform: uppercase;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+/* child selector */
+/* # used for id's and > to move throught the hierarchy*/
+#menu>li>a /* from menu / li / a */
+{
+    font-size: 18px;
+    color: red;
+    text-decoration: none;
+}
+
+/* Priority */
+/* Priority List:
+    3) Last one
+    2) id (specific configurations)
+    1) !important <-- highest priority
+*/
+
+h1
+{
+    background-color: aqua !important; /* First priority*/
+}
+
+#Hi h1 /* second priority */
+{
+    background-color: brown;
+}
+
+h1      /* third priority*/
+{
+    background-color: blue;
+}
+
