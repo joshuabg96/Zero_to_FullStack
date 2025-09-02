@@ -1,0 +1,143 @@
+/* Background */
+.Container /* We use the "." to make a reference to a class*/
+{
+    width: 70%;             /* We can use a percentage to make it responsive*/
+    height: 300px;
+    /*background: blue;*/
+    margin: 30px auto;      /* auto = responsive - First value = up and down, second value = left and right side */
+
+    background-color: blue;                     /* Adding a background color*/
+    /* Adding an image as a background and an imagen as a background of the image*/
+    background-image: url(../img/spidy.png), url(../img/sun.png);
+    background-repeat: no-repeat;       /* The images will not repeate*/
+    /* Select the position of the image, first two values are related with vertical axis and the second two values are related with horizontal axis or we can use top bottom right left center to align automatically */
+    /*background-position: top 10px right 50px;*/
+    background-position: center center;
+
+    /* Modify the size of the image, we can sue contain to adapt automatically the image to the container*/
+    /* cover = Cover all the container */
+    background-size: contain; 
+
+}
+
+.attachment
+{
+    width: 100%;
+    height: 100vh;      /* vh = percentage of the visualized window */
+    background-image: url(../img/img-hero.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.fixed
+{
+    /* the funcion fixed is used to give an effect related with the movement, if we are watching the image and we start scrolling down, the image will be static*/
+    background-attachment: fixed;
+}
+
+/* Gradients */
+.degraded
+{
+    width: 80%;
+    height: 400px;
+    margin: 30px auto;
+    background: blue;
+    /* this is the way to createa a gradient, the first element is the direction and the second and the third are the start and the finish color */
+    background-image: linear-gradient(to right, red, pink);
+    /* Another way is to determine the percentage of the color */
+    background-image: linear-gradient(crimson 30%, steelblue 80%);
+}
+
+.header
+{
+    padding: 0.1px;
+    height: 650px;
+    /* You can add a image with the gradient*/
+    /* You can have more gradients at cssgradient,io*/
+    background-image: linear-gradient(#00008b7e, #4683b481), url(../img/hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Margin */
+.box
+{
+    width: 300px;
+    height: 150px;
+}
+
+.box1
+{
+    background: steelblue;
+    border: 1px solid black;
+    /*
+    margin-top: 50px;
+    margin-right: 25px;
+    margin-left: 30px;*/
+
+    /*We can set a margin in one line as following margin: top right bottom left;*/
+    /* We can use only two values and that means top and bottom*/
+    /* margin 0 auto that means that we are going to add margin automatically to put it at the center but we have to add a width */
+    margin: 50px 30px 25px 30px;
+
+    /* Margin collapse is when we have two margins and they overlap so it takes the biggest */
+    margin-bottom: 50px;
+}
+
+.box2
+{
+    /* padding top right bottom left*/
+    padding: 20px;
+    background: rebeccapurple;
+    margin-top: 30px;
+    margin-left: 20px;
+    /* Everything that exceeds the container will be hidden*/
+    overflow: hidden;
+    /* all the margin and padding are included in the widht and height selected*/
+    box-sizing: border-box;
+    /* The pading and the margin are added to widht and height selected*/
+    box-sizing: content-box;
+}
+
+/* Border */
+.box
+{
+    background: orangered;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    margin-top: 40px;
+
+    /* border width style color */
+    border: 10px dashed brown;
+
+    /* border-width: top right bottom left; */
+    /* border-style: top right bottom left; */
+    /* border-color: top right bottom left; */
+
+    border-top: 10px solid brown;
+    border-right: 5px dashed white;
+    border-bottom: 8px double black;
+    border-left: 10px dotted steelblue;
+
+    border-top-width: 20px;
+    border-top-style: double;
+    border-top-color: aqua;
+}
+
+.img
+{
+    /* Convert the image in a box and make it modifiable*/
+    display: block;
+    width: 200px;
+    height: 200px;
+    /* Adapt the size of the image to make it look with a good proportions*/
+    object-fit: cover;
+    margin: 20px auto;
+    /* Make a rounds off the edges*/
+    border-radius: 50%;
+    /* Makes rounds top left side*/
+    border-top-left-radius: 50px;
+}
