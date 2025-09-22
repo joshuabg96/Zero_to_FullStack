@@ -1,0 +1,55 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+body
+{
+    padding: 40px;
+}
+
+section
+{
+    max-width: 1035px;
+    border: 1px solid black;
+}
+
+.box
+{
+    /*Convert text to a box that we can move as we want*/
+    display: block;
+    width: 250px;
+    height: 250px;
+    background-color: lightblue;
+    border: 10px solid red;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 15px;
+    padding: 20px;
+    padding-bottom: 34px;
+    /* Move the boxes
+    float left <-- All to the left
+    float right <-- All to the right
+    float none <-- default configuration*/
+    float: left;
+
+}
+
+.box
+{
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* Vertical height*/
+    line-height: 250px;
+}
+
+.clearfix
+{
+    /*Configuration of the boxes to none = default */
+    float: none;
+    /* Clean all the flooters*/
+    clear: both;
+}
